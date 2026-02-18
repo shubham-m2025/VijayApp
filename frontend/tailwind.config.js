@@ -52,6 +52,18 @@ module.exports = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
+  			},
+  			coral: {
+  				50: '#fff5f3',
+  				100: '#ffe8e3',
+  				200: '#ffd4cc',
+  				300: '#ffb3a6',
+  				400: '#ff8a70',
+  				500: '#ff6347',
+  				600: '#ed4a2f',
+  				700: '#c83a23',
+  				800: '#a43421',
+  				900: '#883123'
   			}
   		},
   		keyframes: {
